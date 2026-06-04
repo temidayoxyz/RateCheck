@@ -1,0 +1,6 @@
+{
+  "name": "RateCheck",
+  "description": "AI-Powered Pricing Intelligence. Analyze freelance project descriptions to get realistic market pricing and client communication advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
